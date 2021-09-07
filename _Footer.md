@@ -1,0 +1,1 @@
+Copyright (C) 1979-2021 Sander W. van der Laan | you can even include a footer here.
